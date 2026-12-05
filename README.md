@@ -30,6 +30,8 @@ X/Twitter 持续输出、法庭证词、SEC 文件等 30+ 一手来源深度调�
 
 </div>
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/elon-musk-skill/?utm_source=github&utm_medium=readme&utm_campaign=elon-musk-skill) ｜ [English Guide →](https://www.huasheng.ai/en/skills/elon-musk-skill/?utm_source=github&utm_medium=readme&utm_campaign=elon-musk-skill)
+
 ---
 
 ## 效果示例
